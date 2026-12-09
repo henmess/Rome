@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T09:33:00+02:00",
+  "checked": "2026-12-09T10:33:00+02:00",
   "items": {
     "flights": {
       "name": "✈️ טיסות ישראייר 6H347 / 6H350",
@@ -154,10 +154,11 @@
       ],
       "quotes": {
         "israir": null,
-        "google-flights": 690
+        "google-flights": null
       },
       "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpBEgoyMDI2LTEyLTIwIh8KA1RMVhIKMjAyNi0xMi0yMBoDRkNPKgI2SDIDMzQ3KABqBwgBEgNUTFZyBwgBEgNGQ08aQRIKMjAyNi0xMi0yMyIfCgNGQ08SCjIwMjYtMTItMjMaA1RMVioCNkgyAzM1MCgAagcIARIDRkNPcgcIARIDVExWQAFAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=IL&curr=USD",
-      "note": "בדיקת 08.12 (10:33) ב־Google Flights: 6H347 ב־20.12 (16:10–18:55) ו־6H350 ב־23.12 (20:10–00:30), הלוך וחזור לשני מבוגרים באקונומי, הזמנה ישירות מישראייר: $690 כולל מיסים (תיק יד אחד חינם לנוסע, מזוודה בתשלום). זה $306 (80%) יותר מה־$384 ששילמנו, עלייה של $20 מ־07.12. אתר ישראייר לא נבדק. הכרטיסים שלנו כבר בידינו, כך שזה מידע בלבד."
+      "note": "בדיקת 08.12 (10:33) ב־Google Flights: 6H347 ב־20.12 (16:10–18:55) ו־6H350 ב־23.12 (20:10–00:30), הלוך וחזור לשני מבוגרים באקונומי, הזמנה ישירות מישראייר: $690 כולל מיסים (תיק יד אחד חינם לנוסע, מזוודה בתשלום). זה $306 (80%) יותר מה־$384 ששילמנו, עלייה של $20 מ־07.12. אתר ישראייר לא נבדק. הכרטיסים שלנו כבר בידינו, כך שזה מידע בלבד.",
+      "error": "Google Flights לא הציג תוצאות (\"Oops, something went wrong\") בבדיקה 09.12 10:33"
     },
     "hotel": {
       "name": "🏨 <bdi>White Hotel</bdi>, רומא (3 לילות)",
@@ -984,9 +985,9 @@
         "agoda": null
       },
       "link": "https://book.blastness.com/results?lingua_int=eng&id_albergo=20709&dc=1596&id_stile=&notti_1=3&tot_camere=1&tot_adulti=2&tot_bambini=0&gg=20&mm=12&aa=2026",
-      "note": "בדיקת 09.12 (09:33): מנוע ההזמנות של המלון עדיין מציג \"We currently have no availability\" ל־20–23.12, 2 מבוגרים, חדר אחד (ב־04.12 09:34 הוצע לזמן קצר רק Classic Room ב־€776). Booking.com, Agoda ו־Hotels.com לא נבדקו בריצה זו. ההזמנה שלנו (€585 על החדר) קיימת ואינה מושפעת.",
+      "note": "בדיקת 09.12 (10:33): מנוע ההזמנות של המלון עדיין מציג \"We currently have no availability\" ל־20–23.12, 2 מבוגרים, חדר אחד (ב־04.12 09:34 הוצע לזמן קצר רק Classic Room ב־€776). Booking.com, Agoda ו־Hotels.com לא נבדקו בריצה זו. ההזמנה שלנו (€585 על החדר) קיימת ואינה מושפעת.",
       "paid_note": "הזמנו מחדש ב־27.11: €635 בסך הכול, €585 על החדר (ארוחת בוקר, מס עירוני, ביטול חינם עד 16.12) ועוד €50 על צ׳ק־אאוט מאוחר. משווים רק את מחיר החדר. ההזמנות הקודמות (€603 ב־25.11 ו־€677 בהתחלה) בוטלו.",
-      "error": "אין זמינות לתאריכים 20–23.12 באתר המלון (בדיקה 09.12 09:33; החדרים אזלו אחרי הזמינות של 04.12 09:34)"
+      "error": "אין זמינות לתאריכים 20–23.12 באתר המלון (בדיקה 09.12 10:33; החדרים אזלו אחרי הזמינות של 04.12 09:34)"
     }
   }
 }
