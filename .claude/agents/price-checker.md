@@ -29,12 +29,12 @@ Check whether the price includes the city tax (our €635 does). If a site exclu
 3. Prices shown in ILS: convert to the paid currency with the day's rate (ECB / WebSearch), rounded to 1 unit, and keep the ILS amount in `ils`.
 
 ## How often
-The scheduled task runs **every hour**. Check the **hotel on every run**. Check the **flights only once a day**, on the first run at or after **10:00 Israel time** (daytime checks are less likely to hit the captcha than night ones), and only if `items.flights.history` has no entry for today's date yet. If that check fails (captcha / site not loading), you may try **once more** on the first run at or after 16:00 the same day; after that, leave it for tomorrow. On every other run leave the flights item untouched. Flights are already booked, so they are information only, and checking Google Flights every hour would trigger its captcha.
+The scheduled task runs **once a day at 10:33 Israel time**. Check **both the hotel and the flights** on that run. If a check fails (captcha / site not loading), record the `error`, keep the existing quotes and leave it for tomorrow (no retry the same day). Flights are already booked, so they are information only; checking Google Flights more often would trigger its captcha.
 
 ## Write the result
 Update `data/prices.json` (keep its format; the page reads it):
 - For each item with a matching price: append `{ "d": "YYYY-MM-DD", "t": "HH:MM", "p": <total in the paid currency>, "src": "<site>", "ils": <ILS amount or null> }` to `items.<id>.history` (`d`/`t` = the check time in Israel time, Asia/Jerusalem).
-  Always append a new entry, even if today already has entries (the check runs every hour and prices move during the day). Remove that item's `error`.
+  Always append a new entry, even if today already has entries (the check runs once a day). Remove that item's `error`.
 - Set `items.<id>.quotes` to today's matching prices per source in the paid currency, e.g. `{ "hotel": 727, "booking.com": 760, "hotels.com": null, "agoda": 748 }` or `{ "israir": 384, "google-flights": 390 }` (null = not available / blocked).
 - Set `items.<id>.link` to the official page that shows this search, when the site has such a link.
 - Set `items.<id>.fare` to a short Hebrew description of what was compared (e.g. "חדר זוגי · ארוחת בוקר · ביטול חינם · באתר המלון").
